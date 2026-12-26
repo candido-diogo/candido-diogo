@@ -4,7 +4,7 @@
 
 University of Brasília (UnB) | Brasília, Brazil
 
-[ORCID](https://orcid.org/0009-0000-2733-2046) · [Lattes CV](https://lattes.cnpq.br/8795180435192673) · [LinkedIn](https://www.linkedin.com/in/diogo-candido-a6440725)
+[Google Scholar](https://scholar.google.com.br/citations?user=BsF1ij0AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-2733-2046) · [Lattes CV](https://lattes.cnpq.br/8795180435192673) · [LinkedIn](https://www.linkedin.com/in/diogo-candido-a6440725)
 
 ## About me
 
@@ -36,7 +36,7 @@ Research on machine learning applied to Earth observation, vegetation monitoring
 ## Selected publications
 
 - Candido, D. S.; Alves de Oliveira, H. T.; Costa, M. B. (2025). [Unveiling Business Processes Control-Flow: Automated Extraction of Entities and Constraint Relations from Text](https://www.scitepress.org/PublicationsDetail.aspx?ID=Yd6XhNLgecY%3D&t=1). *27th International Conference on Enterprise Information Systems (ICEIS)*, vol. 2, pp. 771–782.
-- [ENIAC 2024 — paper associated with the master's research](https://sol.sbc.org.br/index.php/eniac/article/view/33860/33651). *Brazilian Symposium on Artificial Intelligence and Computational Intelligence*.
+- [ENIAC 2024 — paper associated with the master's research](https://sol.sbc.org.br/index.php/eniac/article/view/33860/33651). *Encontro Nacional de Inteligência Artificial e Computacional (ENIAC)*.
 
 ## Education
 
