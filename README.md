@@ -4,7 +4,7 @@
 
 University of Brasília (UnB) | Brasília, Brazil
 
-[Google Scholar](https://scholar.google.com.br/citations?user=BsF1ij0AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-2733-2046) · [Lattes CV](https://lattes.cnpq.br/8795180435192673) · [LinkedIn](https://www.linkedin.com/in/diogo-candido-a6440725)
+[Academic website](https://candido-diogo.github.io/) · [Google Scholar](https://scholar.google.com.br/citations?user=BsF1ij0AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-2733-2046) · [Lattes CV](https://lattes.cnpq.br/8795180435192673) · [LinkedIn](https://www.linkedin.com/in/diogo-candido-a6440725)
 
 ## About me
 
