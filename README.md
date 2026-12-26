@@ -26,7 +26,7 @@ My doctoral research explores machine learning and Earth observation for vegetat
 
 Developed an annotated corpus and evaluated machine learning and deep learning methods for named entity recognition and relation classification in natural-language descriptions of business processes.
 
-- [Master's dissertation (IFES, 2024)](https://repositorio.ifes.edu.br/xmlui/bitstream/handle/123456789/5802/Diogo%20de%20Santana%20Candido.pdf?isAllowed=y&sequence=1)
+- [Master's dissertation (IFES, 2024) — institutional repository](https://repositorio.ifes.edu.br/handle/123456789/5802) · [Item record](https://repositorio.ifes.edu.br/items/09020f3a-7c91-4fab-b1da-7b56672ae250)
 - [BPM Dataset — research code and annotated corpus (LAICSI/IFES)](https://github.com/laicsiifes/bpm_dataset)
 
 ### Doctoral research — GeoAI and remote sensing
